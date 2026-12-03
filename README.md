@@ -6,6 +6,8 @@ Find legacy RSA configurations and check whether vendor advisories apply to soft
 
 ## Run an audit
 
+**Full audit prompt:** [crypto-exposure-audit-prompt.md](crypto-exposure-audit-prompt.md) covers RSA and other public-key cryptography across application stacks and infrastructure. It produces a report and a CycloneDX inventory. Open the file and copy its contents into your coding agent. For a shorter RSA-only review with vendor CVE checks, use the prompt below.
+
 1. Open your coding agent at the root of the code or configuration you want to review. Keep the audit scope explicit. For a host review, provide a directory with selected configuration files, public certificates or keys, and an installed package inventory.
 2. Copy the **Audit prompt** below into the agent. Set the allowed paths and name any policy or CVE you want assessed. The audit returns its report in chat by default.
 3. Review the findings and coverage. If the agent needs to read proprietary code or configuration, use a tool and workspace approved for that data.
